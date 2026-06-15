@@ -1,0 +1,29 @@
+/* Variables de color */
+:root {
+    --primario: #2563eb;
+    --oscuro: #0f172a;
+    --gris-fondo: #f1f5f9;
+    --blanco: #ffffff;
+}
+
+body { font-family: sans-serif; margin: 0; padding: 0; background-color: var(--gris-fondo); }
+
+/* --- ESTILOS LOGIN --- */
+.login-body { display: flex; justify-content: center; align-items: center; height: 100vh; }
+.login-container { background: var(--blanco); padding: 40px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); width: 100%; max-width: 400px; }
+.login-form h2 { color: var(--primario); text-align: center; }
+.input-group { margin-bottom: 20px; }
+.input-group label { display: block; margin-bottom: 5px; font-weight: bold; }
+.input-group input { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; box-sizing: border-box; }
+.btn-login { width: 100%; padding: 12px; background: var(--primario); color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; }
+
+/* --- ESTILOS DASHBOARD --- */
+.dashboard-body .layout { display: flex; height: 100vh; }
+.sidebar { width: 260px; background: var(--oscuro); color: white; padding: 20px; display: flex; flex-direction: column; }
+.sidebar ul { list-style: none; padding: 0; flex-grow: 1; }
+.sidebar li { padding: 15px; cursor: pointer; border-radius: 5px; }
+.sidebar li.active, .sidebar li:hover { background: var(--primario); }
+.main-content { flex-grow: 1; padding: 30px; }
+.stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 20px; }
+.stat-card { background: white; padding: 20px; border-radius: 10px; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+.btn-logout { background: #ef4444; color: white; border: none; padding: 10px; border-radius: 5px; cursor: pointer; }

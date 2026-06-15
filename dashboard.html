@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Talent - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+    <div class="layout">
+        <aside class="sidebar">
+            <h1 class="logo">In Talent</h1>
+            <nav>
+                <ul>
+                    <li class="active">🏠 Inicio</li>
+                    <li>📂 Categorías</li>
+                    <li>👷 Lista de Profesionales</li>
+                    <li>📝 Solicitar Servicio</li>
+                    <li>👤 Perfil de Usuario</li>
+                </ul>
+            </nav>
+            <button id="btnCerrar" class="btn-logout">Cerrar Sesión</button>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <input type="text" placeholder="Buscar servicios (ej. Plomero, Abogado)...">
+            </header>
+
+            <section class="welcome-section">
+                <h2>Panel de Inicio</h2>
+                <div class="stats-grid">
+                    <div class="stat-card"><h3>12</h3><p>Servicios Activos</p></div>
+                    <div class="stat-card"><h3>5</h3><p>Mensajes</p></div>
+                    <div class="stat-card"><h3>4.9</h3><p>Tu Calificación</p></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="in_talent.js"></script>
+</body>
+</html>
